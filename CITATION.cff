@@ -1,0 +1,28 @@
+
+cff-version: 1.2.0
+message: "If you use this research or software, please cite it using the following metadata."
+title: "Do Stale Repository Instructions Mislead AI Coding Agents?"
+type: software
+authors:
+  - family-names: Garlapati
+    given-names: Rohan Reddy
+repository-code: "https://github.com/RohanReddyGarlapati/stale-repo-instructions-study"
+license: MIT
+abstract: >
+  A pre-specified empirical study investigating how stale
+  repository instructions affect AI coding agent effort
+  and task success using Claude Code and Multi-SWE-bench.
+  The study compares accurate guidance, stale guidance,
+  and no guidance across 23 tasks and 276 analyzed
+  scheduled runs. This work is a technical report
+  and has not been peer-reviewed.
+keywords:
+  - AI coding agents
+  - large language models
+  - context engineering
+  - repository instructions
+  - software engineering
+  - empirical research
+  - LLM evaluation
+  - reproducible research
+  - Multi-SWE-bench
