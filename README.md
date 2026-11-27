@@ -36,6 +36,22 @@ The protocol and primary analysis were frozen at the commit tagged `prereg-v1` (
 - **Runs:** 23 tasks × 3 conditions × 4 repeats, conditions shuffled within each task and repeat (seed 20261013).
 - **Primary measures:** tool calls per run (all 23 tasks) and task success (the 12 tasks solved in one or two of three no-guidance screening runs).
 
+
+## Experimental Design
+
+The following diagram summarizes the experimental design,
+three guidance conditions, and primary evaluation measures.
+
+![Experimental Design](assets/experimental-design.svg)
+
+
+Conditions were shuffled within each task and repetition.
+The 276 analyzed scheduled runs include documented reruns.
+See [DEVIATIONS.md](DEVIATIONS.md) and
+[RERUN_SENSITIVITY.md](RERUN_SENSITIVITY.md)
+for interruptions, deviations, and exploratory checks.
+
+
 ## Interruptions and exploratory checks
 
 The deviation log records 167 initial session-limit failures before a successful model call: 56/92 accurate, 56/92 stale, and 55/92 no-guidance attempts. Failed attempts and interrupted comparison blocks were rerun under the documented schedule. Similar counts across conditions do not rule out schedule or restart-time effects.
